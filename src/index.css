@@ -1,0 +1,212 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Sophisticated Professional Design System for Plethora DEX Aggregator
+   Elegant glassmorphism with deep navy blues and warm gold accents
+   All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Professional Light Mode Palette */
+    --background: 0 0% 100%;
+    --background-secondary: 210 17% 98%;
+    --background-glass: 210 17% 98% / 0.8;
+    --foreground: 210 24% 16%;
+    --foreground-secondary: 210 16% 46%;
+
+    /* Glass Panel System */
+    --glass-primary: 210 17% 98% / 0.9;
+    --glass-secondary: 210 17% 95% / 0.7;
+    --glass-border: 210 20% 88% / 0.3;
+    --glass-shadow: 210 24% 16% / 0.05;
+
+    /* Professional Color Palette */
+    --primary: 210 24% 16%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glass: 210 24% 16% / 0.05;
+    
+    --accent: 35 81% 56%;
+    --accent-foreground: 210 24% 16%;
+    --accent-glass: 35 81% 56% / 0.1;
+    --accent-glow: 35 81% 56% / 0.2;
+
+    --secondary: 210 20% 88%;
+    --secondary-foreground: 210 24% 16%;
+    --secondary-glass: 210 20% 88% / 0.7;
+
+    /* Financial Colors */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --success-glass: 142 71% 45% / 0.1;
+    
+    --warning: 35 81% 56%;
+    --warning-foreground: 210 24% 16%;
+    --warning-glass: 35 81% 56% / 0.1;
+    
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --destructive-glass: 0 72% 51% / 0.1;
+
+    /* Neutral System */
+    --muted: 210 20% 88%;
+    --muted-foreground: 210 16% 46%;
+    --muted-glass: 210 20% 88% / 0.5;
+
+    /* UI Elements */
+    --card: 210 17% 98%;
+    --card-foreground: 210 24% 16%;
+    --popover: 210 17% 98%;
+    --popover-foreground: 210 24% 16%;
+    --border: 210 20% 88%;
+    --border-glass: 210 20% 88% / 0.3;
+    --input: 210 17% 95%;
+    --input-glass: 210 17% 98% / 0.9;
+    --ring: 35 81% 56%;
+
+    /* Professional Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(210 24% 16%), hsl(210 24% 24%));
+    --gradient-accent: linear-gradient(135deg, hsl(35 81% 56%), hsl(35 81% 48%));
+    --gradient-glass: linear-gradient(135deg, hsl(210 17% 98% / 0.9), hsl(210 17% 95% / 0.7));
+    --gradient-backdrop: linear-gradient(135deg, hsl(210 17% 98%), hsl(210 20% 95%));
+
+    /* Professional Shadows */
+    --shadow-glass: 0 8px 32px hsl(210 24% 16% / 0.05);
+    --shadow-accent: 0 8px 32px hsl(35 81% 56% / 0.15);
+    --shadow-elegant: 0 4px 24px hsl(210 24% 16% / 0.08);
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* Professional Dark Mode Palette */
+    --background: 210 24% 6%;
+    --background-secondary: 210 24% 8%;
+    --background-glass: 210 24% 8% / 0.8;
+    --foreground: 210 17% 95%;
+    --foreground-secondary: 210 16% 70%;
+
+    /* Dark Glass Panel System */
+    --glass-primary: 210 24% 12% / 0.9;
+    --glass-secondary: 210 24% 10% / 0.7;
+    --glass-border: 210 20% 20% / 0.3;
+    --glass-shadow: 0 0 0 / 0;
+
+    /* Dark Professional Colors */
+    --primary: 210 17% 95%;
+    --primary-foreground: 210 24% 16%;
+    --primary-glass: 210 17% 95% / 0.05;
+    
+    --accent: 35 81% 56%;
+    --accent-foreground: 210 24% 16%;
+    --accent-glass: 35 81% 56% / 0.1;
+    --accent-glow: 35 81% 56% / 0.2;
+
+    --secondary: 210 24% 16%;
+    --secondary-foreground: 210 17% 95%;
+    --secondary-glass: 210 24% 16% / 0.7;
+
+    /* Dark Financial Colors */
+    --success: 142 71% 45%;
+    --success-foreground: 210 24% 6%;
+    --success-glass: 142 71% 45% / 0.1;
+    
+    --warning: 35 81% 56%;
+    --warning-foreground: 210 24% 6%;
+    --warning-glass: 35 81% 56% / 0.1;
+    
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 17% 95%;
+    --destructive-glass: 0 72% 51% / 0.1;
+
+    /* Dark Neutral System */
+    --muted: 210 24% 16%;
+    --muted-foreground: 210 16% 60%;
+    --muted-glass: 210 24% 16% / 0.5;
+
+    /* Dark UI Elements */
+    --card: 210 24% 8%;
+    --card-foreground: 210 17% 95%;
+    --popover: 210 24% 8%;
+    --popover-foreground: 210 17% 95%;
+    --border: 210 24% 16%;
+    --border-glass: 210 20% 20% / 0.3;
+    --input: 210 24% 12%;
+    --input-glass: 210 24% 12% / 0.9;
+    --ring: 35 81% 56%;
+
+    /* Dark Professional Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(210 24% 8%), hsl(210 24% 12%));
+    --gradient-accent: linear-gradient(135deg, hsl(35 81% 56%), hsl(35 81% 48%));
+    --gradient-glass: linear-gradient(135deg, hsl(210 24% 12% / 0.9), hsl(210 24% 8% / 0.7));
+    --gradient-backdrop: linear-gradient(135deg, hsl(210 24% 6%), hsl(210 24% 8%));
+
+    /* Dark Professional Shadows */
+    --shadow-glass: 0 8px 32px hsl(0 0% 0% / 0.3);
+    --shadow-accent: 0 8px 32px hsl(35 81% 56% / 0.2);
+    --shadow-elegant: 0 4px 24px hsl(0 0% 0% / 0.2);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter;
+    background: var(--gradient-backdrop);
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+}
+
+@layer components {
+  /* Glass Panel Components */
+  .glass-panel {
+    background: var(--gradient-glass);
+    backdrop-filter: blur(16px);
+    border: 1px solid hsl(var(--border-glass));
+    box-shadow: var(--shadow-glass);
+  }
+
+  .glass-card {
+    @apply glass-panel rounded-xl p-6;
+  }
+
+  .glass-button {
+    @apply glass-panel rounded-lg px-4 py-2 transition-all duration-200;
+    @apply hover:shadow-accent hover:scale-[1.02];
+  }
+
+  /* Professional Animations */
+  .elegant-fade-in {
+    animation: elegantFadeIn 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .elegant-slide-up {
+    animation: elegantSlideUp 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  @keyframes elegantFadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes elegantSlideUp {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
